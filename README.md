@@ -58,6 +58,51 @@ Consider subscribing to [this free newsletter](https://zerolu.substack.com/p/hel
 
 This repo gets up to **20,000 visitors per day**, [mail me](mailto:iamzerolu@gmail.com) if you want a limited sponsor slot!
 
+---
+
+## 🤖 NEW: AI-Powered Image Prompt Generator
+
+**Convert your ideas into perfectly tailored Nano Banana Pro prompts automatically!**
+
+We've built an intelligent prompt generator that analyzes this entire prompt library and creates 2 completely different, customized approaches for your specific needs.
+
+### ✨ What It Does
+
+- 📝 Takes your long text description, image modification request, or creative idea
+- 💡 Asks clarifying questions to understand your vision
+- 🎯 Analyzes 80+ prompts across 10 categories from this library
+- 🎨 Generates 2 different approaches from different categories
+- 📦 Outputs ready-to-use JSON prompts for Nano Banana Pro
+
+### 🚀 Quick Start
+
+**Option 1: Python Script (Local)**
+```bash
+python3 prompt_generator.py
+```
+
+**Option 2: Use with Claude/ChatGPT/Gemini**
+- Copy the system prompt from `SYSTEM_PROMPT.md`
+- Paste into your preferred LLM
+- Start generating custom prompts!
+
+### 📚 Documentation
+
+- [**Quick Start Guide**](QUICKSTART.md) - Get started in 60 seconds
+- [**Full Documentation**](PROMPT_GENERATOR_GUIDE.md) - Complete usage guide with examples
+- [**System Prompt**](SYSTEM_PROMPT.md) - For Claude/GPT/Gemini integration
+- [**Example Output**](example_output.json) - See what you'll get
+
+### 💡 Example Use Cases
+
+- "Convert my bathroom selfie to a professional LinkedIn photo" → Get 2 different professional approaches
+- "Visualize my startup pitch deck as an infographic" → Get educational + creative approaches
+- "Turn my floor plan into a realistic interior design" → Get multiple rendering styles
+
+**[→ Get Started with the Prompt Generator](QUICKSTART.md)**
+
+---
+
 ## 📖 Table of Contents
 
 1. [Photorealism & Aesthetics](#1-photorealism--aesthetics)

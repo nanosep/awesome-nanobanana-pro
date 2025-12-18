@@ -1,0 +1,38 @@
+{
+  "user_request": "I want to convert my casual bathroom selfie into a professional headshot for LinkedIn",
+  "clarifications": {
+    "goal": "Create professional headshot from casual photo",
+    "style": "Corporate but approachable",
+    "use_case": "LinkedIn profile and resume",
+    "elements": "Neutral background, business attire, confident expression",
+    "aspect_ratio": "Portrait (3:4 or 4:5)"
+  },
+  "approach_1": {
+    "category": "Photorealism & Aesthetics",
+    "title": "Silicon Valley Style Professional Business Photo",
+    "rationale": "This approach leverages professional studio photography techniques with specific camera and lighting specifications to transform casual photos into polished corporate headshots. Perfect for tech professionals who need a modern, clean LinkedIn presence. The prompt emphasizes natural skin texture and proper lighting to avoid the 'AI-generated' look.",
+    "prompt": "Keep the facial features of the person in the uploaded image exactly consistent. Dress them in a professional navy blue business suit with a white shirt, similar to the reference image. Background: Place the subject against a clean, solid dark gray studio photography backdrop. The background should have a subtle gradient, slightly lighter behind the subject and darker towards the edges (vignette effect). There should be no other objects. Photography Style: Shot on a Sony A7III with an 85mm f/1.4 lens, creating a flattering portrait compression. Lighting: Use a classic three-point lighting setup. The main key light should create soft, defining shadows on the face. A subtle rim light should separate the subject's shoulders and hair from the dark background. Crucial Details: Render natural skin texture with visible pores, not an airbrushed look. Add natural catchlights to the eyes. The fabric of the suit should show a subtle wool texture. Compose with ample headroom above the subject, direct eye contact with the camera, and a confident yet approachable expression. Final image should be an ultra-realistic, 8k professional headshot with a 3:4 portrait aspect ratio, suitable for LinkedIn profile use."
+  },
+  "approach_2": {
+    "category": "Social Networking & Avatars",
+    "title": "Professional Headshot Creator with Airy Lighting",
+    "rationale": "An alternative approach that creates a brighter, more contemporary professional photo with softer lighting and a warmer feel. This style works particularly well for creative professionals, consultants, or client-facing roles where personality and approachability are as important as professionalism. The high-angle shot and bright lighting create an open, friendly impression.",
+    "prompt": "A professional, high-resolution profile photo, maintaining the exact facial structure, identity, and key features of the person in the input image. The subject is framed from the chest up, with ample headroom. The person looks directly at the camera with a warm, confident smile. They are styled for a professional photo studio shoot, wearing a premium smart casual blazer in a subtle charcoal gray or navy blue with a white or light blue shirt underneath. The background is a solid neutral studio color in warm gray (#E5E5E5) or soft beige. Shot from a slightly high angle with bright and airy soft, diffused studio lighting, gently illuminating the face and creating a subtle catchlight in the eyes, conveying a sense of clarity and openness. Captured on an 85mm f/1.8 lens with a shallow depth of field, exquisite focus on the eyes, and beautiful, soft bokeh in the background. Observe crisp detail on the fabric texture of the blazer, individual strands of hair, and natural, realistic skin texture with visible pores. The atmosphere exudes confidence, professionalism, and approachability. Clean and bright cinematic color grading with subtle warmth and balanced tones, ensuring a polished and contemporary feel. The final image should feel inviting and professional, perfect for a LinkedIn profile that stands out. Aspect ratio 4:5 for optimal LinkedIn display."
+  },
+  "usage_instructions": {
+    "note": "Both prompts are ready to use with Nano Banana Pro (Gemini 2.0 Flash Experimental)",
+    "steps": [
+      "1. Upload your casual selfie/bathroom mirror photo to Nano Banana Pro",
+      "2. Copy one of the prompts above",
+      "3. Paste the prompt and generate",
+      "4. If you want to try a different style, use the other approach",
+      "5. You can also mix elements from both prompts for a custom result"
+    ],
+    "tips": [
+      "Approach 1 is best for: Traditional corporate roles, finance, law, executive positions",
+      "Approach 2 is best for: Creative industries, consulting, sales, marketing, startups",
+      "Both maintain your facial features while upgrading the setting and styling",
+      "You can adjust the blazer color in either prompt to match your brand colors"
+    ]
+  }
+}
